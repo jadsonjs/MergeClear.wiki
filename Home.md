@@ -1,5 +1,7 @@
 Welcome to the MergeClear wiki!
 
+In this wiki we will keep information about the approach proposed to merge clone systems.
+
 **CLONING PROBLEM**
 
 Despite the existence of well-structured and systematic reuse approaches such as software product line engineering , many institutions apply a “clone-and-own” reuse approach to develop, evolve and customize software systems. This results mostly because cloning is a simple, fast, practical and easy to understand technique that allows reusing existing software system implementations, and to independently adapt and evolve them for new contexts and scenarios.
