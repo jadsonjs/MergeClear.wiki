@@ -16,7 +16,7 @@ HEMIRECS approach proposal to identify these problems organizing the evolution i
 
 ![Merge Clear](https://github.com/jadsonjs/MergeClear/blob/master/br.ufrn.spl.ev/IMGS/MergeClear.png)
 
-**STRUCTURAL EVOLUION MODEL**
+**STRUCTURAL EVOLUTION MODEL**
 
 The module executes an algorithm that compares the source and target systems searching for changes applied to the features and code assets of the systems. It produces as output a delta model containing differences between the source and target.
 
